@@ -1,0 +1,7 @@
+{
+  "name": "homepage", // プロジェクト名
+  "compatibility_date": "2026-02-14",
+  "assets": {
+    "directory": "./out", // Next.jsのビルド出力先を指定
+  },
+}
